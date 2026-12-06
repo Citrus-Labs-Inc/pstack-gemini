@@ -1,0 +1,22 @@
+[
+  {
+    "path": "README.md",
+    "text": "this is an Antigravity port of Lauren Tan's (poteto's) pstack, from [cursor/plugins]",
+    "reason": "credits the upstream source"
+  },
+  {
+    "path": "plugin.json",
+    "text": "\"url\": \"https://github.com/cursor/plugins/tree/main/pstack\"",
+    "reason": "author link to the upstream source"
+  },
+  {
+    "path": "skills/poteto-mode/scripts/",
+    "text": "command -v origin",
+    "reason": "dormant Origin forge detection kept identical to upstream helper code; gh is the default"
+  },
+  {
+    "path": "skills/automate-maintainer/SKILL.md",
+    "text": "ScriptedAlchemy/plugins PR #1",
+    "reason": "attribution to the generator's origin PR"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pstack",
+  "displayName": "pstack",
+  "version": "0.15.36-gemini.1",
+  "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence. an Antigravity-native port of Lauren Tan's pstack.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "/setup-pstack configure pstack model tiers for my roles",
+    "/poteto-mode help me understand and plan this task",
+    "/poteto-help show what pstack can do"
+  ],
+  "author": {
+    "name": "Lauren Tan",
+    "url": "https://github.com/cursor/plugins/tree/main/pstack"
+  },
+  "homepage": "https://github.com/Citrus-Labs-Inc/pstack-gemini",
+  "repository": "https://github.com/Citrus-Labs-Inc/pstack-gemini",
+  "license": "MIT",
+  "keywords": [
+    "pstack",
+    "poteto-mode",
+    "workflow",
+    "principles",
+    "agent-style",
+    "subagents",
+    "unslop",
+    "antigravity",
+    "gemini"
+  ]
+}
